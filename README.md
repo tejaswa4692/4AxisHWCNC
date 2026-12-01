@@ -69,6 +69,9 @@ This is the same as A1 but this has just a stainless steel wire formed into a ho
 - Then 12V from other PSU goes in the brushed ESC connected to nichrome wire ends
 - and that ESC is controlled by a servo tester, You can alternatively use a flysky receiver which i will be using for initial tests
 
+![Project Screenshot](assets/Wiring.png)
+Note that i currently have not added that on which pin will ESC be connected, the thing is that i currently dont know for sure myself claude did tell me a pin is free but im not adding in diagram, When i ship the build i will remember to update everything
+
 ## Things i paid extra attention to
 
 - Made sure that the 0 point of the nozzle is the 0 point of the ply aswell
