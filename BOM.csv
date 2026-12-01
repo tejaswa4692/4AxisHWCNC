@@ -1,0 +1,28 @@
+Item Name,Qty,Price (total) (USD),Item link,Notes
+Wooden Ply 10mm,2,$0.00,https://example.com/example_item,This is to make the base and cutting surface of the assembly
+JK45HS35 Stepper,2,$15.00,https://robu.in/product/nema17-1-6kgcm-stepper-motor/,For the Y axis to move wire up and down
+LM10 Linear bearing,4,$2.40,https://robu.in/product/lm10uu-10-mm-linear-bearings-linear-motion-bearing/,Linear bearings for the X axis 
+Stepper coupling,4,$5.00,https://robu.in/product/easymech-aluminium-nema17-shaft-coupling-5mm-x-8mm/,Coupling for nema17 to connect with lead scerew
+JK42HS40 Stepper,2,$0.00,https://robu.in/product/nema17-40mm-1-2a-unipolar-stepper-motor-w-1m-cable/,Stepper for X axis
+M6 Volcano style nozzle,1,$0.54,https://robu.in/product/e3d-v5-v6-extra-nozzle-0-4mm-brass-nozzle-for-3d-printers/,M6 3D printer brass nozzle
+A4988 Stepper Motor,4,$4.15,https://robocraze.com/products/a4988-stepper-motor-driver?_pos=1&_sid=145d5c01e&_ss=r,Good modern day drivers for stepper
+CNC sheild V3,1,$2.00,https://robocraze.com/products/cnc-shield-for-arduino?variant=40192593232025,Arduino UNO compatible shield
+Arduino UNO ,1,$0.00,--,Good reliable MCU i have lying around
+Lead screw 150mm,2,$2.60,https://robu.in/product/150mm-trapezoidal-4-start-8mm-thread-2mm-pitch-lead-screw/,150mm lead screw for Y axis
+Copper nut,4,$2.73,https://robocraze.com/products/4-start-t-type-copper-nut-2mm-pitch?variant=40193520599193,Copper nut for Y axis as they dont come with em
+330mm lead screw ,2,$5.82,https://robocraze.com/products/330mm-trapezoidal-4-start-lead-screw-8mm-thread-2mm-pitch-lead-screw-with-copper-nut?variant=43145716695264,330mm lead screw for X axis
+4mm smooth rod,1,$1.20,https://onlyscrews.in/products/4mm-smooth-rod-stainless-steel-304-1meter-1000mm?variant=54470796443961,For the Y axis holder thingy? to stop it from rotating in one place
+Stainless steel rod 10mm,4,$15.00,https://robocraze.com/products/stainless-steel-smooth-rod-shaft-10-mm-x-400-mm,400mm stainless steel rod for X axis
+Yellow PETG,1,$9.20,https://wol3d.com/product/elegoo-petg-3d-printer-filament/,Elegoo PETG for parts 
+M3 Heatset inserts,30,$0.00,,From onlysccrews i already have
+PSU,2,$1.72,https://electronicspices.com/product/s-60-12-12v5a-60watt-dc-output-smps-metal-case-power-supply-ac-to-dc,12V PSU to power arduino and steppers
+Brused ESC,1,$7.45,https://robu.in/product/30-a-brushed-esc-no-brake/,ESC to control the temperature of wire
+M3 Screws,30,$0.00,--,I already have
+Wood screws (countersink),10,$0.00,--,I already have
+Shipping and extras,1,$5.00,--,--
+ ,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+Total Price (USD):,$74.81,,,
