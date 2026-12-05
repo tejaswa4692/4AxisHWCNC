@@ -1,4 +1,4 @@
-# 4 Axis hit wire CNC foam cutter
+# 4 Axis hot wire CNC foam cutter
 
 I work a LOT on UAVs and i absolutely love em, But one thing that holds me back is sweep, taper and washout in wings, its always super hard to get them right manually,
 And at the scale at whcih i crash these aircrafts i need a quick and easy solution to manufacturer wings fast with taper and sweep (also i want a cool addition for my homelab : P)
