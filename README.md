@@ -66,16 +66,15 @@ This is the same as A1 but this has just a stainless steel wire formed into a ho
 
 - Each motor can be attached to ANY one of the stepper driver in the shield as they can be configured later via tweaking the firmware
 - 12V PSU wires go to both the shield and arduino UNO, This should be connected in parallel
-- Then 12V from other PSU goes in the brushed ESC connected to nichrome wire ends
-- and that ESC is controlled by a servo tester, You can alternatively use a flysky receiver which i will be using for initial tests
+- Then 12V from other PSU goes in the GATE pin of mosfet, and SpnEN pin goes to Gate, the positive end of nichrome wire is connected to the drain and negative is just to negative of the PSU
 
 ![Project Screenshot](assets/Wiring.png)
-Note that i currently have not added that on which pin will ESC be connected, the thing is that i currently dont know for sure myself claude did tell me a pin is free but im not adding in diagram, When i ship the build i will remember to update everything
 
 ## Things i paid extra attention to
 
 - Made sure that the 0 point of the nozzle is the 0 point of the ply aswell
-- Printed the wire spool in real life and made sure it works as intended, this required multiple iteration to get right but i was able to get it dialed in 
+- Printed the wire spool in real life and made sure it works as intended, this required multiple iteration to get right but i was able to get it dialed in
+- Shout out to the reviewer for telling me fixes on this and helping me polish it even more : D
 
 ## CAD
 
